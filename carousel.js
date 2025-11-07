@@ -12,9 +12,9 @@ const carouselImages = [
 
 // Зображення для каруселі  2
 const carouselImages2 = [
-    { src: "./Pictures/i.jpg", alt: "I" },
+    { src: "./Pictures/I.jpg", alt: "I" },
     { src: "./Pictures/you.jpg", alt: "You" },
-        { src: "./Pictures/we.jpg", alt: "We" },
+    { src: "./Pictures/we.jpg", alt: "We" },
     { src: "./Pictures/they.jpg", alt: "They" },
     { src: "./Pictures/he.jpg", alt: "He" },
     { src: "./Pictures/she.jpg", alt: "She" },

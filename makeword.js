@@ -2,7 +2,7 @@
 
 // --- ДАНІ ДЛЯ ГРИ ---
 const letterPuzzlesData = [
-    { phrase: "I", image: "./Pictures/я.jpg" },
+    { phrase: "I", image: "./Pictures/Я.jpg" },
     { phrase: "You", image: "./Pictures/ти.jpg" },
     { phrase: "He", image: "./Pictures/він.jpg" },
     { phrase: "She", image: "./Pictures/вона.jpg" },
